@@ -1,0 +1,48 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Shared Compute & Transparent Download Pools (Zero Style Pollution)
+_shared_pv_node/
+_shared_pv_venv/
+_shared_pv_cache/
+**/node_modules/
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+
+# User Song Projects (when created inside workspace)
+projects/
+songs/
+*-pv/
+!lyric-pv-starter/
+
+# PV Build, Cache & Render Outputs (keep .gitkeep skeletons intact)
+**/public/audio/*.wav
+**/public/audio/*.mp3
+**/public/audio/*.flac
+**/public/audio/*.m4a
+**/public/audio/*.ogg
+**/public/audio/*.aac
+**/public/assets/fonts/*.otf
+**/public/assets/fonts/*.ttf
+**/public/assets/fonts/*.ttc
+**/public/assets/fonts/*.woff*
+**/_work/stems/*
+!**/_work/stems/.gitkeep
+**/_work/renders/*
+!**/_work/renders/.gitkeep
+**/_work/qa_sheets/*
+!**/_work/qa_sheets/.gitkeep
+**/_work/audio_listen.*
+**/_work/ledger_report.json
+**/_work/.*.lock
+**/_work/.ledger.undo.json
+**/_work/.listen.sha256
+**/_work/.*.tmp
+**/src/data/.*.tmp
+**/_work/whisper_transcript.txt
+*.part.mp4

@@ -1,0 +1,137 @@
+{
+  "songTitle": "Original Studio Track",
+  "fps": 60,
+  "durationSec": 6.0,
+  "totalFrames": 360,
+  "bpm": 120.0,
+  "timeSignature": [
+    4,
+    4
+  ],
+  "beats": [
+    {
+      "index": 0,
+      "bar": 1,
+      "beatInBar": 1,
+      "timeSec": 0.0,
+      "frame": 0,
+      "isDownbeat": true
+    },
+    {
+      "index": 1,
+      "bar": 1,
+      "beatInBar": 2,
+      "timeSec": 0.5,
+      "frame": 30,
+      "isDownbeat": false
+    },
+    {
+      "index": 2,
+      "bar": 1,
+      "beatInBar": 3,
+      "timeSec": 1.0,
+      "frame": 60,
+      "isDownbeat": false
+    },
+    {
+      "index": 3,
+      "bar": 1,
+      "beatInBar": 4,
+      "timeSec": 1.5,
+      "frame": 90,
+      "isDownbeat": false
+    },
+    {
+      "index": 4,
+      "bar": 2,
+      "beatInBar": 1,
+      "timeSec": 2.0,
+      "frame": 120,
+      "isDownbeat": true
+    },
+    {
+      "index": 5,
+      "bar": 2,
+      "beatInBar": 2,
+      "timeSec": 2.5,
+      "frame": 150,
+      "isDownbeat": false
+    },
+    {
+      "index": 6,
+      "bar": 2,
+      "beatInBar": 3,
+      "timeSec": 3.0,
+      "frame": 180,
+      "isDownbeat": false
+    },
+    {
+      "index": 7,
+      "bar": 2,
+      "beatInBar": 4,
+      "timeSec": 3.5,
+      "frame": 210,
+      "isDownbeat": false
+    },
+    {
+      "index": 8,
+      "bar": 3,
+      "beatInBar": 1,
+      "timeSec": 4.0,
+      "frame": 240,
+      "isDownbeat": true
+    },
+    {
+      "index": 9,
+      "bar": 3,
+      "beatInBar": 2,
+      "timeSec": 4.5,
+      "frame": 270,
+      "isDownbeat": false
+    },
+    {
+      "index": 10,
+      "bar": 3,
+      "beatInBar": 3,
+      "timeSec": 5.0,
+      "frame": 300,
+      "isDownbeat": false
+    },
+    {
+      "index": 11,
+      "bar": 3,
+      "beatInBar": 4,
+      "timeSec": 5.5,
+      "frame": 330,
+      "isDownbeat": false
+    }
+  ],
+  "lines": [
+    {
+      "id": "line_001",
+      "text": "等待投入录音室母带生成真实逐字轴",
+      "startFrame": 30,
+      "endFrame": 300,
+      "words": [
+        {
+          "id": "w_0001",
+          "text": "等待投入",
+          "startFrame": 30,
+          "endFrame": 120
+        },
+        {
+          "id": "w_0002",
+          "text": "录音室母带",
+          "startFrame": 120,
+          "endFrame": 210
+        },
+        {
+          "id": "w_0003",
+          "text": "生成真实逐字轴",
+          "startFrame": 210,
+          "endFrame": 300
+        }
+      ]
+    }
+  ]
+}

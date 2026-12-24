@@ -1,0 +1,45 @@
+{
+  "name": "original-lyric-pv-project",
+  "version": "3.2.2",
+  "private": true,
+  "description": "Unopinionated 16:9 60fps deterministic Music PV synthesis engine powered by Remotion 4.0: unified realtime code and external offline media, 7-channel cached audio ledger, shared node pool, and incremental section rendering",
+  "scripts": {
+    "bootstrap": "node scripts/bootstrap.mjs",
+    "font:fetch": "node scripts/bootstrap.mjs font",
+    "dev": "remotion studio src/index.ts",
+    "ledger": "node scripts/run_python.mjs scripts/build_audio_ledger.py",
+    "preflight": "tsx scripts/preflight.ts",
+    "inspect": "tsx scripts/inspect_scene.ts",
+    "inspect:seams": "tsx scripts/inspect_scene.ts --seams",
+    "inspect:clip": "tsx scripts/render_master.ts --mode inspect-clip",
+    "render:scene": "tsx scripts/render_master.ts --mode scene",
+    "render:animatic": "tsx scripts/render_master.ts --mode animatic",
+    "render:firstcut": "tsx scripts/render_master.ts --mode firstcut",
+    "render:bench": "tsx scripts/render_master.ts --mode benchmark",
+    "render:4k-lite": "tsx scripts/render_master.ts --mode master4k-lite",
+    "render:4k-high": "tsx scripts/render_master.ts --mode master4k-high",
+    "render:4k-lossless": "tsx scripts/render_master.ts --mode master4k-lossless",
+    "clean:cache": "tsx scripts/render_master.ts --mode clean",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.240",
+    "@remotion/cli": "4.0.240",
+    "@remotion/media-utils": "4.0.240",
+    "@remotion/renderer": "4.0.240",
+    "@remotion/three": "4.0.240",
+    "@react-three/drei": "^9.114.0",
+    "@react-three/fiber": "^8.17.10",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.240",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.5",
+    "@types/react": "^18.3.11",
+    "@types/three": "^0.169.0",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.3"
+  }
+}
